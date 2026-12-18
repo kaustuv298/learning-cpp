@@ -1,7 +1,14 @@
 #include<iostream>
 using namespace std;
 
-int add(int a,int b);
+int add(int a,int b)
+{
+    int result;
+
+    result = a+b;
+
+    return result;
+}
 
 int main()
 {
@@ -15,13 +22,4 @@ int main()
     cout << "your number sum : " << add(n1,n2);
 
     return 0;
-}
-
-int add(int a,int b)
-{
-    int result;
-
-    result = a+b;
-
-    return result;
 }
