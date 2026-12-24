@@ -1,12 +1,12 @@
 # 🚀 Learning C++
 
-A day-by-day record of my journey learning **C++** from scratch. Every folder holds small, focused programs that I wrote while practising a new concept, from printing output to functions, arrays and function overloading.
+A day-by-day record of my journey learning **C++** from scratch. Every folder holds small, focused programs that I wrote while practising a new concept, from printing output to functions, arrays, strings and classes.
 
 > Started as a first-year B.Tech CSE student at **JUET Guna**. Learning in public, one program at a time.
 
 ![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Status](https://img.shields.io/badge/status-learning-brightgreen)
-![Programs](https://img.shields.io/badge/programs-28-blue)
+![Programs](https://img.shields.io/badge/programs-48-blue)
 
 ---
 
@@ -26,19 +26,20 @@ A day-by-day record of my journey learning **C++** from scratch. Every folder ho
 ```
 learning-cpp/
 ├── basic/
-│   ├── day_1/        # Output, input, basic arithmetic
-│   ├── day_2/        # Strings with getline, all arithmetic operators
-│   └── day_3/        # if / else if, for loop, while loop
+│   ├── day_1/            # Output, input, basic arithmetic
+│   ├── day_2/            # getline, all arithmetic operators
+│   └── day_3/            # if / else if, for loop, while loop
 ├── function/
-│   ├── day 4/        # Functions, default arguments, pass by reference
-│   └── day 5/        # Function overloading, inline functions
-├── Array/
-│   ├── declare.c++   # 1D array declaration and traversal
-│   ├── input_arr.c++ # Taking array input from the user
-│   ├── task_1.c++    # Sum of array elements
-│   ├── task_2.c++    # Largest and smallest element
-│   └── 2d_array/     # 2D arrays and nested loops
-└── revision/         # Revision tasks: overloading, inline, const references
+│   ├── day 4/            # Functions, default arguments, pass by reference
+│   └── day 5/            # Function overloading, inline functions
+├── Array/                # 1D arrays: input, sum, max and min
+│   └── 2d_array/         # 2D arrays and nested loops
+├── revision/             # Function revision tasks
+│   └── practice/
+│       ├── condtitonal_statements/  # Calculator, leap year, quadratic roots and more
+│       └── looping/                 # Factorial, sum of n numbers, table
+├── string/               # length, concatenation, indexing, getline
+└── class_and_ojects/     # Classes, access specifiers, constructors
 ```
 
 ---
@@ -48,10 +49,13 @@ learning-cpp/
 | Module | Concepts |
 |--------|----------|
 | **Basics** | `cout`, `cin`, variables, arithmetic operators (`+ - * / %`), `string` and `getline()` |
-| **Control Flow** | `if` / `else if` / `else`, grading logic, `for` loop, `while` loop |
+| **Control Flow** | `if` / `else if` / `else`, `switch`, grading logic, `for` loop, `while` loop |
 | **Functions** | Function declaration and definition, return values, default arguments, pass by reference (`&`), `const` references |
 | **Function Features** | Function overloading, `inline` functions |
 | **Arrays** | 1D arrays, user input into arrays, finding sum / max / min, 2D arrays with nested loops |
+| **Strings** | `length()`, concatenation, character indexing, `getline()`, `toupper()` |
+| **Recursion** | Factorial |
+| **OOP Basics** | Classes, objects, `private` / `public`, member functions outside the class, default and parameterized constructors |
 | **Revision** | Practice problems combining all the concepts above |
 
 ---
@@ -122,10 +126,11 @@ The same function name `area()` works for both shapes. The compiler picks the ri
 - [x] Conditions and loops
 - [x] Functions, overloading, inline
 - [x] Arrays (1D and 2D)
+- [x] String basics
 - [ ] Strings in depth
 - [ ] Pointers
 - [ ] Structures
-- [ ] Classes and Objects (OOP)
+- [x] Classes, objects and constructors
 - [ ] Inheritance and Polymorphism
 - [ ] File handling
 - [ ] STL (vectors, maps, sets)
